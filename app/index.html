@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Rivera household budget</title>
+<meta name="description" content="HomeLedger: one household's whole budget — income, spending, bills, goals and the 50/30/20 plan, all in one place.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">⌂</span>
+    <div>
+      <strong>HomeLedger</strong>
+      <span class="brand-sub">The Rivera household &middot; November 2026</span>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Sections">
+    <a href="#/" data-route="">Dashboard</a>
+    <a href="#/transactions" data-route="transactions">Transactions</a>
+    <a href="#/budgets" data-route="budgets">Budgets</a>
+    <a href="#/planner" data-route="planner">50/30/20 Planner</a>
+    <a href="#/goals" data-route="goals">Savings goals</a>
+    <a href="#/bills" data-route="bills">Bills</a>
+  </nav>
+  <div class="month-switch" role="group" aria-label="Month">
+    <button id="prev-month" type="button" aria-label="Previous month">&larr;</button>
+    <span id="month-label">November 2026</span>
+    <button id="next-month" type="button" aria-label="Next month">&rarr;</button>
+  </div>
+</header>
+
+<main id="view" aria-live="polite"></main>
+
+<footer class="foot">
+  <p><strong>HomeLedger</strong> is a demo household budget for the Rivera family of four (two adults, two kids, one dog). Every figure on this site is part of that household's November 2026 budget; nothing here is a live bank feed. Figures are in US dollars.</p>
+  <p class="foot-links">
+    <a href="#/">Dashboard</a> &middot;
+    <a href="#/transactions">Transactions</a> &middot;
+    <a href="#/budgets">Budgets</a> &middot;
+    <a href="#/planner">Planner</a> &middot;
+    <a href="#/goals">Goals</a> &middot;
+    <a href="#/bills">Bills</a>
+  </p>
+  <p class="foot-note">Built as an original household-budget site. Data stays in your browser (localStorage); use “Reset demo data” on the Dashboard to restore the November figures.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
